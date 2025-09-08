@@ -1,0 +1,16 @@
+# API Documentation - Système de Détection de Fraude
+
+## Endpoints
+
+### POST /internal/risk/registration-score/
+Calcule le score de risque pour une inscription.
+
+**Request Body:**
+```json
+{
+  "email": "user@example.com",
+  "phone": "+237612345678",
+  "ip": "192.168.1.1",
+  "device_id": "device123",
+  "user_agent": "Mozilla/5.0..."
+}
